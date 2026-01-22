@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Footer() {
   return (
@@ -13,21 +14,26 @@ export default function Footer() {
               San Francisco, CA
             </p>
           </div>
-          
+
           <div className="flex flex-col gap-4">
             <div className="font-mono text-xs text-white/40 uppercase mb-2">Sitemap</div>
-            {['Manifesto', 'Services', 'Case Studies', 'Research'].map((item) => (
-              <a key={item} href="#" className="text-white/80 hover:text-accent transition-colors flex items-center gap-2 group">
-                {item}
+            {[
+              { label: 'Manifesto', href: '/manifesto' },
+              { label: 'Services', href: '/services' },
+              { label: 'Case Studies', href: '/case-studies' },
+              { label: 'Research', href: '/research' }
+            ].map((item) => (
+              <Link key={item.label} href={item.href} className="text-white/80 hover:text-accent transition-colors flex items-center gap-2 group">
+                {item.label}
                 <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
-              </a>
+              </Link>
             ))}
           </div>
 
           <div className="flex flex-col gap-4">
             <div className="font-mono text-xs text-white/40 uppercase mb-2">Legal</div>
-            <a href="#" className="text-white/80 hover:text-accent transition-colors">Privacy Policy</a>
-            <a href="#" className="text-white/80 hover:text-accent transition-colors">Terms of Service</a>
+            <Link href="/privacy-policy" className="text-white/80 hover:text-accent transition-colors">Privacy Policy</Link>
+            <Link href="/terms-of-service" className="text-white/80 hover:text-accent transition-colors">Terms of Service</Link>
           </div>
         </div>
 
@@ -35,12 +41,12 @@ export default function Footer() {
           <div className="font-mono text-[10px] text-white/30">
             © 2024 NEXT AGENCY SYSTEMS. ALL RIGHTS RESERVED.
           </div>
-          
+
           <div className="flex items-center gap-3 px-4 py-2 border border-white/10 rounded-full bg-white/5">
-             <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
-             <span className="font-mono text-[10px] text-white/60 tracking-wider">
-               SYSTEM: OPERATIONAL / MONITORING SEARCHGPT
-             </span>
+            <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
+            <span className="font-mono text-[10px] text-white/60 tracking-wider">
+              SYSTEM: OPERATIONAL / MONITORING SEARCHGPT
+            </span>
           </div>
         </div>
       </div>
