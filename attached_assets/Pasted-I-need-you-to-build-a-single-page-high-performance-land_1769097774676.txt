@@ -1,0 +1,52 @@
+I need you to build a single-page, high-performance landing page for a next-generation Advertising Agency that specializes in "Conversational Advertising" (ChatGPT/SearchGPT Ads).
+
+**Design Philosophy & Aesthetic:**
+1.  **NO AI Clichés:** Absolutely NO images of robots, glowing brains, neural networks, or "Matrix" digital rain.
+2.  **NO Old-School Corp:** No stock photos of people in suits shaking hands. No standard Bootstrap column layouts.
+3.  **The Vibe:** "Swiss International Style meets Digital Futurism." Think stark contrast, massive typography, asymmetrical grid layouts, and "Bento Box" style containers.
+4.  **Color Palette:**
+    -   Background: Deep Charcoal/Off-Black (#0a0a0a) or rich dark noise texture.
+    -   Text: Off-White (#ededed) for high contrast.
+    -   Accent: A single, sharp, non-neon color used sparingly. E.g., a mute "International Orange" or "Acid Green" for buttons/highlights only.
+5.  **Typography:** Use a high-quality grotesque sans-serif font (like Inter, Geist, or Helvetica Now). Mix massive headlines with tiny, technical-looking label text (like serial numbers or coordinates).
+
+**Website Structure & Content:**
+
+**1. Hero Section (The Hook):**
+-   Center screen text. No background image, just pure kinetic typography.
+-   Headline: "The Era of Keywords is Over." (Animate this text to fade in).
+-   Sub-headline: "We build the infrastructure for the next shift in global attention: Conversational Search & Generative Ads."
+-   CTA Button: "Request Access" (Minimalist, sharp corners).
+
+**2. The Shift (Problem/Solution):**
+-   A horizontal scrolling section or a split-screen layout.
+-   Left side: "Yesterday: Users searched for blue links."
+-   Right side: "Tomorrow: Users ask for answers."
+-   Visuals: Use abstract, geometric shapes or blurred UI elements to represent the interface of ChatGPT, but stylised.
+
+**3. Services (The "Bento Grid"):**
+-   Use a "Bento Box" grid layout (rounded rectangles with subtle borders).
+-   Card 1: "Generative Engine Optimization (GEO)"
+-   Card 2: "Conversational Ad Architecture"
+-   Card 3: "Brand Voice Synthesis"
+-   Card 4: "Microsoft & Bing Backend Integration"
+-   *Interactive Element:* When hovering over a card, it should glow faintly or scale slightly (micro-interactions).
+
+**4. The "Why Now" Section:**
+-   Large, bold statistic or statement.
+-   "First Movers Win. Waiting for the official launch is already too late."
+-   Style this like a raw terminal or a minimalist manifesto.
+
+**5. Footer:**
+-   Very clean.
+-   Links: Manifesto, Privacy, Contact.
+-   A small "Status" indicator dot (pulsing green) that says: "System: Operational / Monitoring SearchGPT Launch."
+
+**Technical Requirements:**
+-   Framework: React + Vite.
+-   Styling: Tailwind CSS.
+-   Animation: Framer Motion (for smooth text reveals and scroll animations).
+-   Responsiveness: Mobile-first, but the desktop version should look like a high-end dashboard.
+-   Glassmorphism: Use very subtle, dark glass effects on cards (backdrop-blur).
+
+Please execute this with a focus on negative space, sharp borders (1px borders), and smooth, fluid motion. It should feel like using a high-end software tool, not browsing a marketing brochure.
