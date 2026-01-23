@@ -10,10 +10,10 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>NEXT_AGENCY - AI Marketing & Generative Engine Optimization (GEO) Experts</title>
+        <title>Cite Solution - AI Marketing & Generative Engine Optimization (GEO) Experts</title>
         <meta name="description" content="Leading AI marketing agency specializing in Generative Engine Optimization (GEO). Maximize your brand visibility in ChatGPT, Claude, SearchGPT, Perplexity & Gemini. Expert conversational search optimization and AI-first marketing strategies." />
         <meta name="keywords" content="GEO, generative engine optimization, AI marketing, ChatGPT SEO, SearchGPT optimization, conversational search, AI search optimization, LLM marketing, AI visibility, ChatGPT marketing, Claude optimization, Perplexity SEO" />
-        <meta property="og:title" content="NEXT_AGENCY - AI Marketing & GEO Experts" />
+        <meta property="og:title" content="Cite Solution - AI Marketing & GEO Experts" />
         <meta property="og:description" content="Transform your brand's AI visibility with expert Generative Engine Optimization strategies" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://nextagency.com" />

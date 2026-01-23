@@ -7,8 +7,8 @@ export default function TermsOfService() {
     return (
         <>
             <Helmet>
-                <title>Terms of Service - NEXT_AGENCY | Legal Terms & Conditions</title>
-                <meta name="description" content="NEXT_AGENCY's Terms of Service governing the use of our AI marketing, GEO optimization, and conversational search services. Understand your rights, responsibilities, and our service agreements." />
+                <title>Terms of Service - Cite Solution | Legal Terms & Conditions</title>
+                <meta name="description" content="Cite Solution's Terms of Service governing the use of our AI marketing, GEO optimization, and conversational search services. Understand your rights, responsibilities, and our service agreements." />
                 <meta name="keywords" content="terms of service, legal terms, service agreement, terms and conditions, user agreement, AI marketing terms, GEO services agreement" />
                 <meta name="robots" content="index, follow" />
                 <link rel="canonical" href="https://nextagency.com/terms-of-service" />
@@ -41,17 +41,17 @@ export default function TermsOfService() {
                                 <section>
                                     <h2 className="font-display text-3xl text-white mb-4">1. Acceptance of Terms</h2>
                                     <p className="leading-relaxed mb-4">
-                                        Welcome to NEXT_AGENCY. By accessing our website at nextagency.com ("Website") or using our Generative Engine Optimization (GEO), AI marketing services, and related offerings ("Services"), you agree to be bound by these Terms of Service ("Terms").
+                                        Welcome to Cite Solution. By accessing our website or using our Generative Engine Optimization (GEO), AI marketing services, and related offerings ("Services"), you agree to be bound by these Terms of Service ("Terms").
                                     </p>
                                     <p className="leading-relaxed">
-                                        If you do not agree to these Terms, you may not access or use our Services. These Terms constitute a legally binding agreement between you ("Client," "you," or "your") and NEXT_AGENCY ("we," "us," or "our").
+                                        If you do not agree to these Terms, you may not access or use our Services. These Terms constitute a legally binding agreement between you ("Client," "you," or "your") and Cite Solution ("we," "us," or "our").
                                     </p>
                                 </section>
 
                                 <section>
                                     <h2 className="font-display text-3xl text-white mb-4">2. Description of Services</h2>
                                     <p className="leading-relaxed mb-4">
-                                        NEXT_AGENCY provides AI-first marketing and optimization services, including but not limited to:
+                                        Cite Solution provides AI-first marketing and optimization services, including but not limited to:
                                     </p>
                                     <ul className="list-disc list-inside space-y-2 ml-4">
                                         <li><strong>Generative Engine Optimization (GEO):</strong> Strategies to enhance brand visibility in AI-powered search platforms including ChatGPT, Claude, SearchGPT, Perplexity, and Gemini</li>
@@ -128,7 +128,7 @@ export default function TermsOfService() {
 
                                     <h3 className="font-display text-xl text-white mb-3 mt-6">Our Intellectual Property</h3>
                                     <p className="leading-relaxed mb-4">
-                                        All content, methodologies, tools, software, frameworks, research, and materials developed by NEXT_AGENCY ("Our IP") remain our exclusive property. This includes but is not limited to:
+                                        All content, methodologies, tools, software, frameworks, research, and materials developed by Cite Solution ("Our IP") remain our exclusive property. This includes but is not limited to:
                                     </p>
                                     <ul className="list-disc list-inside space-y-2 ml-4">
                                         <li>GEO methodologies and optimization frameworks</li>
@@ -193,7 +193,7 @@ export default function TermsOfService() {
                                         TO THE MAXIMUM EXTENT PERMITTED BY LAW:
                                     </p>
                                     <ul className="list-disc list-inside space-y-2 ml-4">
-                                        <li>NEXT_AGENCY SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES</li>
+                                        <li>Cite Solution SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES</li>
                                         <li>OUR TOTAL LIABILITY SHALL NOT EXCEED THE FEES PAID BY CLIENT IN THE 12 MONTHS PRECEDING THE CLAIM</li>
                                         <li>WE ARE NOT LIABLE FOR LOSSES DUE TO ALGORITHM CHANGES, THIRD-PARTY ACTIONS, OR FACTORS BEYOND OUR REASONABLE CONTROL</li>
                                         <li>CLAIMS MUST BE BROUGHT WITHIN ONE YEAR OF THE EVENT GIVING RISE TO THE CLAIM</li>
@@ -203,7 +203,7 @@ export default function TermsOfService() {
                                 <section>
                                     <h2 className="font-display text-3xl text-white mb-4">10. Indemnification</h2>
                                     <p className="leading-relaxed">
-                                        You agree to indemnify and hold NEXT_AGENCY harmless from claims, damages, and expenses (including legal fees) arising from: (a) your use of our Services, (b) violation of these Terms, (c) infringement of third-party rights by your materials, or (d) your violation of applicable laws.
+                                        You agree to indemnify and hold Cite Solution harmless from claims, damages, and expenses (including legal fees) arising from: (a) your use of our Services, (b) violation of these Terms, (c) infringement of third-party rights by your materials, or (d) your violation of applicable laws.
                                     </p>
                                 </section>
 
@@ -227,7 +227,7 @@ export default function TermsOfService() {
                                     </p>
                                     <ul className="list-disc list-inside space-y-2 ml-4">
                                         <li>Parties agree to first attempt good-faith negotiations</li>
-                                        <li>If negotiations fail, disputes shall be resolved through binding arbitration in San Francisco, California</li>
+                                        <li>If negotiations fail, disputes shall be resolved through binding arbitration in Perth, Australia</li>
                                         <li>Arbitration shall be conducted under the rules of the American Arbitration Association</li>
                                         <li>The prevailing party may recover reasonable attorney's fees</li>
                                     </ul>
@@ -258,9 +258,9 @@ export default function TermsOfService() {
                                         For questions about these Terms of Service, please contact:
                                     </p>
                                     <div className="bg-white/5 border border-white/10 p-6 font-mono text-sm">
-                                        <p>NEXT_AGENCY</p>
+                                        <p>Cite Solution</p>
                                         <p>Email: legal@nextagency.com</p>
-                                        <p>Address: San Francisco, CA</p>
+                                        <p>Address: Perth, Australia</p>
                                     </div>
                                 </section>
 

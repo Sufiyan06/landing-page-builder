@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 
 export default function WhyNow() {
   return (
@@ -25,13 +26,15 @@ export default function WhyNow() {
             // Manifesto_001
           </p>
           <p className="font-sans text-xl md:text-2xl font-medium leading-relaxed">
-            Waiting for the official launch is already too late. The index is being built now. 
-            The brands that define the semantic relationships today will own the answers of tomorrow.
+            Advertising on AI platforms is just beginning. The brands that define the semantic relationships today will own the answers of tomorrow.
           </p>
           
           <div className="pt-8">
-            <Button className="bg-black text-white hover:bg-white hover:text-black rounded-none h-14 px-8 text-lg font-mono uppercase tracking-wider border border-transparent hover:border-black transition-all">
-              Initiate Consultation
+            <Button 
+              className="bg-black text-white hover:bg-white hover:text-black rounded-none h-14 px-8 text-lg font-mono uppercase tracking-wider border border-transparent hover:border-black transition-all"
+              asChild
+            >
+              <Link href="/contact">Initiate Consultation</Link>
             </Button>
           </div>
         </div>

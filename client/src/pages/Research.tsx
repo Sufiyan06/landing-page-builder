@@ -78,10 +78,10 @@ export default function Research() {
     return (
         <>
             <Helmet>
-                <title>AI Search Research & GEO Insights | NEXT_AGENCY</title>
+                <title>AI Search Research & GEO Insights | Cite Solution</title>
                 <meta name="description" content="Leading research on Generative Engine Optimization (GEO), AI search trends, and conversational marketing. Access white papers, case studies, and data-driven insights on ChatGPT optimization, SearchGPT strategies, and the future of AI-powered discovery." />
                 <meta name="keywords" content="GEO research, AI search trends, conversational search data, ChatGPT user behavior, SearchGPT statistics, LLM optimization research, AI marketing insights, schema markup studies, citation economy" />
-                <meta property="og:title" content="Research & Insights - NEXT_AGENCY" />
+                <meta property="og:title" content="Research & Insights - Cite Solution" />
                 <meta property="og:description" content="Data-driven research on AI search and GEO strategies" />
                 <meta property="og:type" content="website" />
                 <link rel="canonical" href="https://nextagency.com/research" />

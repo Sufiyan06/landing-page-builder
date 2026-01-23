@@ -7,10 +7,10 @@ export default function Manifesto() {
     return (
         <>
             <Helmet>
-                <title>Our Manifesto - NEXT_AGENCY | Leading the Conversational AI Revolution</title>
-                <meta name="description" content="Discover NEXT_AGENCY's vision for the future of digital marketing. We're pioneering Generative Engine Optimization (GEO) and conversational AI strategies to transform how brands connect with audiences in the age of AI-powered search." />
+                <title>Our Manifesto - Cite Solution | Leading the Conversational AI Revolution</title>
+                <meta name="description" content="Discover Cite Solution's vision for the future of digital marketing. We're pioneering Generative Engine Optimization (GEO) and conversational AI strategies to transform how brands connect with audiences in the age of AI-powered search." />
                 <meta name="keywords" content="AI marketing manifesto, conversational AI strategy, GEO principles, AI-first marketing, SearchGPT optimization, future of digital marketing, AI brand visibility" />
-                <meta property="og:title" content="Our Manifesto - NEXT_AGENCY" />
+                <meta property="og:title" content="Our Manifesto - Cite Solution" />
                 <meta property="og:description" content="Leading the revolution in AI-powered marketing and conversational search optimization" />
                 <meta property="og:type" content="article" />
                 <link rel="canonical" href="https://nextagency.com/manifesto" />
@@ -47,7 +47,7 @@ export default function Manifesto() {
                                 <h2 className="font-display text-4xl text-white mb-8">Our Principles</h2>
 
                                 <div className="space-y-8">
-                                    <div className="border-l-2 border-accent pl-6">
+                                    <div className="group border-l-2 border-white/20 hover:border-accent pl-6 transition-colors duration-300">
                                         <h3 className="font-display text-2xl text-white mb-4">1. AI-First Thinking</h3>
                                         <p className="text-white/70 leading-relaxed mb-4">
                                             Traditional search engines are giving way to AI-powered conversational platforms. ChatGPT, Claude, Gemini, Perplexity, and SearchGPT represent the new frontier of information discovery. We architect brand presence for this AI-native ecosystem.
@@ -57,21 +57,21 @@ export default function Manifesto() {
                                         </p>
                                     </div>
 
-                                    <div className="border-l-2 border-white/20 pl-6">
+                                    <div className="group border-l-2 border-white/20 hover:border-accent pl-6 transition-colors duration-300">
                                         <h3 className="font-display text-2xl text-white mb-4">2. Structured Intelligence</h3>
                                         <p className="text-white/70 leading-relaxed mb-4">
                                             Data structure is the new SEO. Schema markup, knowledge graphs, and semantic relationships determine visibility in AI-powered search results. We transform unstructured web content into machine-readable intelligence that AI systems can confidently cite and recommend.
                                         </p>
                                     </div>
 
-                                    <div className="border-l-2 border-white/20 pl-6">
+                                    <div className="group border-l-2 border-white/20 hover:border-accent pl-6 transition-colors duration-300">
                                         <h3 className="font-display text-2xl text-white mb-4">3. Authority Through Depth</h3>
                                         <p className="text-white/70 leading-relaxed mb-4">
                                             Surface-level content won't rank in AI citations. LLMs reward depth, expertise, and comprehensive coverage. We help brands become authoritative sources that AI models trust and reference, building genuine thought leadership that resonates across both human and machine audiences.
                                         </p>
                                     </div>
 
-                                    <div className="border-l-2 border-white/20 pl-6">
+                                    <div className="group border-l-2 border-white/20 hover:border-accent pl-6 transition-colors duration-300">
                                         <h3 className="font-display text-2xl text-white mb-4">4. Conversational Context</h3>
                                         <p className="text-white/70 leading-relaxed mb-4">
                                             Users don't just search anymore—they have conversations. Your brand needs to be part of those dialogues. We optimize content to answer complex, multi-turn queries that AI assistants field thousands of times daily.
@@ -87,7 +87,7 @@ export default function Manifesto() {
                                     By 2027, over 60% of search traffic will flow through AI-powered conversational interfaces. The brands that thrive won't be those with the most backlinks—they'll be those that AI systems trust, understand, and recommend.
                                 </p>
                                 <p className="text-white/80 text-lg leading-relaxed">
-                                    NEXT_AGENCY exists to position forward-thinking companies at the forefront of this transformation. We're not adapting to change—we're architecting the infrastructure that defines it.
+                                    Cite Solution exists to position forward-thinking companies at the forefront of this transformation. We're not adapting to change—we're architecting the infrastructure that defines it.
                                 </p>
                             </section>
 

@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 
 export default function Hero() {
   return (
@@ -67,17 +68,20 @@ export default function Hero() {
           <Button 
             size="lg"
             className="group relative px-8 py-6 bg-white text-black hover:bg-accent hover:text-white rounded-none transition-all duration-300 text-lg font-medium"
+            asChild
           >
-            <span className="relative z-10 flex items-center gap-2">
-              INITIATE SEQUENCE <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </span>
+            <Link href="/contact">
+              <span className="relative z-10 flex items-center gap-2">
+                INITIATE SEQUENCE <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </span>
+            </Link>
           </Button>
         </motion.div>
       </div>
 
       <div className="absolute bottom-10 left-6 md:left-10 font-mono text-[10px] text-white/30 flex flex-col gap-1">
         <span>SCROLL_Y: DETECTED</span>
-        <span>LAT: 40.7128° N</span>
+        <span>LAT: 31.9523° S</span>
       </div>
       
       <div className="absolute bottom-10 right-6 md:right-10 font-mono text-[10px] text-white/30 text-right flex flex-col gap-1">

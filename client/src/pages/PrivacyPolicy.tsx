@@ -7,8 +7,8 @@ export default function PrivacyPolicy() {
     return (
         <>
             <Helmet>
-                <title>Privacy Policy - NEXT_AGENCY | Data Protection & Privacy</title>
-                <meta name="description" content="NEXT_AGENCY's privacy policy outlining how we collect, use, protect, and manage your personal information in compliance with GDPR, CCPA, and international data protection regulations." />
+                <title>Privacy Policy - Cite Solution | Data Protection & Privacy</title>
+                <meta name="description" content="Cite Solution's privacy policy outlining how we collect, use, protect, and manage your personal information in compliance with GDPR, CCPA, and international data protection regulations." />
                 <meta name="keywords" content="privacy policy, data protection, GDPR compliance, CCPA, personal information, data security, privacy rights" />
                 <meta name="robots" content="index, follow" />
                 <link rel="canonical" href="https://nextagency.com/privacy-policy" />
@@ -41,7 +41,7 @@ export default function PrivacyPolicy() {
                                 <section>
                                     <h2 className="font-display text-3xl text-white mb-4">Introduction</h2>
                                     <p className="leading-relaxed mb-4">
-                                        At NEXT_AGENCY ("we," "us," or "our"), we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you visit our website, use our services, or interact with our AI marketing and Generative Engine Optimization (GEO) solutions.
+                                        At Cite Solution ("we," "us," or "our"), we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you visit our website, use our services, or interact with our AI marketing and Generative Engine Optimization (GEO) solutions.
                                     </p>
                                     <p className="leading-relaxed">
                                         By accessing or using our services, you agree to the terms outlined in this Privacy Policy. If you do not agree with our practices, please do not use our services.
@@ -189,9 +189,9 @@ export default function PrivacyPolicy() {
                                         If you have questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
                                     </p>
                                     <div className="bg-white/5 border border-white/10 p-6 font-mono text-sm">
-                                        <p>NEXT_AGENCY</p>
+                                        <p>Cite Solution</p>
                                         <p>Email: privacy@nextagency.com</p>
-                                        <p>Address: San Francisco, CA</p>
+                                        <p>Address: Perth, Australia</p>
                                         <p>Data Protection Officer: dpo@nextagency.com</p>
                                     </div>
                                 </section>

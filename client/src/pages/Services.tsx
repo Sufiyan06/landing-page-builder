@@ -59,10 +59,10 @@ export default function Services() {
     return (
         <>
             <Helmet>
-                <title>AI Marketing Services - GEO & Conversational Search | NEXT_AGENCY</title>
+                <title>AI Marketing Services - GEO & Conversational Search | Cite Solution</title>
                 <meta name="description" content="Expert Generative Engine Optimization (GEO) services for ChatGPT, Claude, SearchGPT & more. Transform your brand visibility in AI-powered search with data structuring, schema optimization, and conversational content strategies." />
                 <meta name="keywords" content="GEO services, generative engine optimization, AI search optimization, ChatGPT SEO, SearchGPT marketing, conversational AI strategy, schema markup services, AI citation optimization, LLM visibility" />
-                <meta property="og:title" content="AI Marketing Services - NEXT_AGENCY" />
+                <meta property="og:title" content="AI Marketing Services - Cite Solution" />
                 <meta property="og:description" content="Leading GEO and conversational search optimization services" />
                 <link rel="canonical" href="https://nextagency.com/services" />
             </Helmet>
@@ -177,10 +177,10 @@ export default function Services() {
                                         Let's build your brand's infrastructure for the conversational web. Schedule a strategic consultation to explore how GEO can transform your digital presence.
                                     </p>
                                     <a
-                                        href="/#contact"
+                                        href="/contact"
                                         className="inline-block px-8 py-4 bg-accent text-white font-mono text-sm uppercase tracking-wider hover:bg-accent/90 transition-colors"
                                     >
-                                        Request Consultation
+                                        Contact Us
                                     </a>
                                 </div>
                             </section>

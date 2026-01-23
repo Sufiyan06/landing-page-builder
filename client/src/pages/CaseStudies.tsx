@@ -83,10 +83,10 @@ export default function CaseStudies() {
     return (
         <>
             <Helmet>
-                <title>GEO Case Studies & AI Marketing Success Stories | NEXT_AGENCY</title>
+                <title>GEO Case Studies & AI Marketing Success Stories | Cite Solution</title>
                 <meta name="description" content="Proven results from our Generative Engine Optimization (GEO) campaigns. See how we've helped SaaS, healthcare, fintech, and e-commerce brands achieve 287% increase in AI citations and dominate ChatGPT, SearchGPT, and Claude recommendations." />
                 <meta name="keywords" content="GEO case studies, AI marketing results, ChatGPT optimization success, SearchGPT rankings, AI citation increase, conversational search case studies, LLM visibility examples, AI SEO success stories" />
-                <meta property="og:title" content="Case Studies - NEXT_AGENCY" />
+                <meta property="og:title" content="Case Studies - Cite Solution" />
                 <meta property="og:description" content="Real results from AI-first marketing strategies" />
                 <link rel="canonical" href="https://nextagency.com/case-studies" />
             </Helmet>

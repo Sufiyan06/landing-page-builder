@@ -1,7 +1,9 @@
 import express, { type Request, Response, NextFunction } from "express";
+import compression from "compression";
 import { registerRoutes } from "./routes";
 import { serveStatic } from "./static";
 import { createServer } from "http";
+import { setupSecurity } from "./security";
 
 const app = express();
 const httpServer = createServer(app);
@@ -12,15 +14,32 @@ declare module "http" {
   }
 }
 
+// Setup security middleware (must be before other middleware)
+setupSecurity(app);
+
+// Compression middleware (reduces response size, improves performance)
+app.use(compression({
+  level: 6, // Compression level (1-9, 6 is a good balance)
+  filter: (req, res) => {
+    // Don't compress if client doesn't support it
+    if (req.headers["x-no-compression"]) {
+      return false;
+    }
+    return compression.filter(req, res);
+  },
+}));
+
+// Body parsing middleware
 app.use(
   express.json({
     verify: (req, _res, buf) => {
       req.rawBody = buf;
     },
+    limit: "10mb", // Limit request body size
   }),
 );
 
-app.use(express.urlencoded({ extended: false }));
+app.use(express.urlencoded({ extended: false, limit: "10mb" }));
 
 export function log(message: string, source = "express") {
   const formattedTime = new Date().toLocaleTimeString("en-US", {
@@ -62,17 +81,32 @@ app.use((req, res, next) => {
 (async () => {
   await registerRoutes(httpServer, app);
 
+  // Error handling middleware - don't expose sensitive information
   app.use((err: any, _req: Request, res: Response, next: NextFunction) => {
     const status = err.status || err.statusCode || 500;
-    const message = err.message || "Internal Server Error";
-
-    console.error("Internal Server Error:", err);
+    
+    // Log full error for debugging (server-side only)
+    console.error("Internal Server Error:", {
+      message: err.message,
+      stack: process.env.NODE_ENV === "development" ? err.stack : undefined,
+      status,
+    });
 
     if (res.headersSent) {
       return next(err);
     }
 
-    return res.status(status).json({ message });
+    // Don't expose internal error details in production
+    const message = 
+      process.env.NODE_ENV === "production" && status === 500
+        ? "Internal Server Error"
+        : err.message || "Internal Server Error";
+
+    return res.status(status).json({ 
+      success: false,
+      error: message,
+      ...(process.env.NODE_ENV === "development" && { stack: err.stack }),
+    });
   });
 
   // importantly only setup vite in development and after
